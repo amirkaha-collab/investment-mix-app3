@@ -1,0 +1,6 @@
+tesseract-ocr
+tesseract-ocr-heb
+tesseract-ocr-eng
+libgl1
+libglib2.0-0
+poppler-utils
